@@ -1,0 +1,7 @@
+{
+  "name": "Cafe Brown",
+  "dataColors": ["#6F4E37", "#C68B59", "#D9B99B", "#3E2C23", "#8C9A5B", "#B5651D"],
+  "background": "#FAF6F1",
+  "foreground": "#3E2C23",
+  "tableAccent": "#6F4E37"
+}

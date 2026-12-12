@@ -1,0 +1,22 @@
+-- Paste these in Power BI: Modeling > New measure
+-- Table name used below: cafe_sales
+
+Total Revenue = SUM(cafe_sales[total])
+
+Total Orders = DISTINCTCOUNT(cafe_sales[order_id])
+
+Items Sold = SUM(cafe_sales[qty])
+
+Avg Order Value = DIVIDE([Total Revenue], [Total Orders])
+
+Revenue Last Month =
+CALCULATE([Total Revenue], DATEADD(cafe_sales[order_date], -1, MONTH))
+
+MoM Growth % =
+DIVIDE([Total Revenue] - [Revenue Last Month], [Revenue Last Month])
+
+UPI Share % =
+DIVIDE(
+    CALCULATE([Total Orders], cafe_sales[payment] = "UPI"),
+    [Total Orders]
+)

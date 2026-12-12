@@ -1,0 +1,461 @@
+order_id,order_date,store,category,item,qty,unit_price,payment,total
+CF-1001,2026-10-01,Koramangala,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1002,2026-10-01,Koramangala,Bakery,Choco Muffin,1,95.00,Cash,95.00
+CF-1003,2026-10-01,Indiranagar,Bakery,Veg Puff,1,45.00,Cash,45.00
+CF-1004,2026-10-01,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1005,2026-10-01,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1006,2026-10-01,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1007,2026-10-02,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1008,2026-10-02,Whitefield,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1009,2026-10-02,Koramangala,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1010,2026-10-02,Indiranagar,Bakery,Brownie,3,130.00,Card,390.00
+CF-1011,2026-10-02,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1012,2026-10-02,Indiranagar,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1013,2026-10-03,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1014,2026-10-03,Indiranagar,Bakery,Choco Muffin,1,95.00,Cash,95.00
+CF-1015,2026-10-03,Koramangala,Beverage,Cappuccino,1,140.00,Cash,140.00
+CF-1016,2026-10-03,Indiranagar,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1017,2026-10-03,Whitefield,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1018,2026-10-03,Koramangala,Bakery,Veg Puff,1,45.00,Card,45.00
+CF-1019,2026-10-03,Whitefield,Beverage,Masala Chai,1,50.00,Card,80.00
+CF-1020,2026-10-04,Indiranagar,Beverage,Hot Chocolate,1,170.00,UPI,200.00
+CF-1021,2026-10-04,Indiranagar,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1022,2026-10-04,Whitefield,Beverage,Iced Tea,3,120.00,UPI,450.00
+CF-1023,2026-10-04,Whitefield,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1024,2026-10-04,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1025,2026-10-04,Whitefield,Bakery,Cheese Sandwich,1,150.00,Cash,150.00
+CF-1026,2026-10-04,Whitefield,Beverage,Filter Coffee,1,60.00,Cash,60.00
+CF-1027,2026-10-05,Whitefield,Beverage,Masala Chai,1,50.00,Cash,50.00
+CF-1028,2026-10-05,Whitefield,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1029,2026-10-05,Whitefield,Beverage,Cold Coffee,3,160.00,Cash,480.00
+CF-1030,2026-10-05,Koramangala,Beverage,Hot Chocolate,1,170.00,UPI,200.00
+CF-1031,2026-10-05,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1032,2026-10-05,Koramangala,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1033,2026-10-05,Indiranagar,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1034,2026-10-06,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1035,2026-10-06,Whitefield,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1036,2026-10-06,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1037,2026-10-06,Indiranagar,Beverage,Hot Chocolate,2,170.00,Cash,400.00
+CF-1038,2026-10-06,Whitefield,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1039,2026-10-06,Koramangala,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1040,2026-10-07,Indiranagar,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1041,2026-10-07,Indiranagar,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1042,2026-10-07,Whitefield,Bakery,Brownie,1,130.00,Card,130.00
+CF-1043,2026-10-07,Koramangala,Beverage,Hot Chocolate,2,170.00,UPI,400.00
+CF-1044,2026-10-07,Koramangala,Beverage,Cappuccino,1,140.00,Cash,140.00
+CF-1045,2026-10-08,Indiranagar,Bakery,Butter Croissant,2,110.00,Card,220.00
+CF-1046,2026-10-08,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1047,2026-10-08,Whitefield,Beverage,Iced Tea,3,120.00,Card,450.00
+CF-1048,2026-10-08,Indiranagar,Bakery,Brownie,2,130.00,Card,260.00
+CF-1049,2026-10-09,Whitefield,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1050,2026-10-09,Indiranagar,Bakery,Cheese Sandwich,1,150.00,Cash,150.00
+CF-1051,2026-10-09,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1052,2026-10-09,Indiranagar,Beverage,Iced Tea,1,120.00,Cash,120.00
+CF-1053,2026-10-09,Whitefield,Beverage,Filter Coffee,3,60.00,Cash,180.00
+CF-1054,2026-10-09,Indiranagar,Beverage,Hot Chocolate,3,170.00,UPI,510.00
+CF-1055,2026-10-09,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1056,2026-10-10,Whitefield,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1057,2026-10-10,Indiranagar,Bakery,Brownie,1,130.00,Cash,130.00
+CF-1058,2026-10-10,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1059,2026-10-10,Whitefield,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1060,2026-10-10,Whitefield,Bakery,Veg Puff,1,45.00,Cash,45.00
+CF-1061,2026-10-10,Indiranagar,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1062,2026-10-10,Indiranagar,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1063,2026-10-10,Koramangala,Bakery,Choco Muffin,2,95.00,UPI,190.00
+CF-1064,2026-10-10,Indiranagar,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1065,2026-10-11,Koramangala,Bakery,Choco Muffin,1,95.00,Cash,95.00
+CF-1066,2026-10-11,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1067,2026-10-11,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1068,2026-10-11,Whitefield,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1069,2026-10-11,Koramangala,Beverage,Cold Coffee,1,160.00,Cash,160.00
+CF-1070,2026-10-11,Whitefield,Bakery,Veg Puff,1,45.00,Cash,45.00
+CF-1071,2026-10-11,Indiranagar,Beverage,Hot Chocolate,3,170.00,UPI,600.00
+CF-1072,2026-10-11,Koramangala,Bakery,Brownie,2,130.00,UPI,260.00
+CF-1073,2026-10-12,Whitefield,Beverage,Iced Tea,1,120.00,Cash,120.00
+CF-1074,2026-10-12,Whitefield,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1075,2026-10-12,Whitefield,Beverage,Cold Coffee,1,160.00,Cash,190.00
+CF-1076,2026-10-12,Koramangala,Beverage,Masala Chai,2,50.00,UPI,100.00
+CF-1077,2026-10-13,Indiranagar,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1078,2026-10-13,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1079,2026-10-13,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1080,2026-10-13,Koramangala,Beverage,Cappuccino,3,140.00,UPI,510.00
+CF-1081,2026-10-13,Koramangala,Beverage,Hot Chocolate,3,170.00,UPI,600.00
+CF-1082,2026-10-14,Whitefield,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1083,2026-10-14,Whitefield,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1084,2026-10-14,Indiranagar,Bakery,Butter Croissant,1,110.00,Cash,110.00
+CF-1085,2026-10-14,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1086,2026-10-14,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1087,2026-10-14,Whitefield,Beverage,Cold Coffee,3,160.00,Cash,480.00
+CF-1088,2026-10-14,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1089,2026-10-15,Koramangala,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1090,2026-10-15,Koramangala,Bakery,Butter Croissant,1,110.00,Card,110.00
+CF-1091,2026-10-15,Koramangala,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1092,2026-10-15,Koramangala,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1093,2026-10-15,Whitefield,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1094,2026-10-15,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1095,2026-10-16,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1096,2026-10-16,Whitefield,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1097,2026-10-16,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1098,2026-10-16,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1099,2026-10-16,Whitefield,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1100,2026-10-17,Indiranagar,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1101,2026-10-17,Koramangala,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1102,2026-10-17,Indiranagar,Beverage,Hot Chocolate,1,170.00,UPI,200.00
+CF-1103,2026-10-17,Whitefield,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1104,2026-10-17,Whitefield,Bakery,Butter Croissant,3,110.00,UPI,297.00
+CF-1105,2026-10-17,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1106,2026-10-17,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1107,2026-10-17,Koramangala,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1108,2026-10-17,Koramangala,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1109,2026-10-17,Koramangala,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1110,2026-10-18,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1111,2026-10-18,Indiranagar,Beverage,Iced Tea,2,120.00,Card,300.00
+CF-1112,2026-10-18,Koramangala,Beverage,Hot Chocolate,1,170.00,Card,200.00
+CF-1113,2026-10-18,Indiranagar,Beverage,Masala Chai,2,50.00,UPI,100.00
+CF-1114,2026-10-18,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1115,2026-10-18,Whitefield,Beverage,Iced Tea,1,120.00,Card,150.00
+CF-1116,2026-10-18,Whitefield,Beverage,Cappuccino,1,140.00,Card,140.00
+CF-1117,2026-10-18,Indiranagar,Beverage,Masala Chai,1,50.00,Cash,80.00
+CF-1118,2026-10-19,Whitefield,Beverage,Filter Coffee,1,60.00,Card,90.00
+CF-1119,2026-10-19,Whitefield,Bakery,Veg Puff,1,45.00,Card,45.00
+CF-1120,2026-10-19,Koramangala,Beverage,Hot Chocolate,3,170.00,Cash,600.00
+CF-1121,2026-10-19,Whitefield,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1122,2026-10-19,Koramangala,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1123,2026-10-19,Whitefield,Beverage,Cold Coffee,1,160.00,Card,160.00
+CF-1124,2026-10-20,Koramangala,Bakery,Cheese Sandwich,1,150.00,Card,150.00
+CF-1125,2026-10-20,Koramangala,Bakery,Cheese Sandwich,2,150.00,Cash,300.00
+CF-1126,2026-10-20,Koramangala,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1127,2026-10-20,Whitefield,Beverage,Iced Tea,2,120.00,Cash,240.00
+CF-1128,2026-10-21,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1129,2026-10-21,Koramangala,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1130,2026-10-21,Whitefield,Bakery,Choco Muffin,1,95.00,Card,95.00
+CF-1131,2026-10-21,Whitefield,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1132,2026-10-21,Whitefield,Beverage,Hot Chocolate,1,170.00,UPI,200.00
+CF-1133,2026-10-21,Indiranagar,Beverage,Cappuccino,1,140.00,Card,170.00
+CF-1134,2026-10-21,Indiranagar,Bakery,Butter Croissant,2,110.00,Card,220.00
+CF-1135,2026-10-22,Indiranagar,Bakery,Cheese Sandwich,1,150.00,Cash,150.00
+CF-1136,2026-10-22,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1137,2026-10-22,Whitefield,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1138,2026-10-22,Indiranagar,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1139,2026-10-23,Whitefield,Beverage,Cappuccino,2,140.00,UPI,280.00
+CF-1140,2026-10-23,Indiranagar,Bakery,Cheese Sandwich,3,150.00,Card,450.00
+CF-1141,2026-10-23,Whitefield,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1142,2026-10-23,Indiranagar,Beverage,Cappuccino,1,140.00,Card,140.00
+CF-1143,2026-10-23,Whitefield,Beverage,Iced Tea,3,120.00,Cash,450.00
+CF-1144,2026-10-23,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1145,2026-10-24,Indiranagar,Bakery,Butter Croissant,1,110.00,Card,110.00
+CF-1146,2026-10-24,Indiranagar,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1147,2026-10-24,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1148,2026-10-24,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1149,2026-10-24,Koramangala,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1150,2026-10-24,Koramangala,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1151,2026-10-24,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1152,2026-10-24,Indiranagar,Beverage,Filter Coffee,3,60.00,Cash,270.00
+CF-1153,2026-10-24,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1154,2026-10-24,Whitefield,Beverage,Filter Coffee,1,60.00,Cash,90.00
+CF-1155,2026-10-25,Whitefield,Beverage,Masala Chai,3,50.00,UPI,150.00
+CF-1156,2026-10-25,Whitefield,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1157,2026-10-25,Koramangala,Beverage,Cold Coffee,1,160.00,Card,190.00
+CF-1158,2026-10-25,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1159,2026-10-25,Koramangala,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1160,2026-10-25,Koramangala,Bakery,Butter Croissant,1,110.00,Card,110.00
+CF-1161,2026-10-25,Koramangala,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1162,2026-10-25,Whitefield,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1163,2026-10-25,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1164,2026-10-25,Koramangala,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1165,2026-10-26,Koramangala,Beverage,Cold Coffee,1,160.00,Cash,160.00
+CF-1166,2026-10-26,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1167,2026-10-26,Indiranagar,Beverage,Filter Coffee,1,60.00,Cash,60.00
+CF-1168,2026-10-26,Whitefield,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1169,2026-10-26,Indiranagar,Beverage,Filter Coffee,3,60.00,UPI,270.00
+CF-1170,2026-10-27,Koramangala,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1171,2026-10-27,Koramangala,Beverage,Hot Chocolate,1,170.00,Card,200.00
+CF-1172,2026-10-27,Whitefield,Beverage,Iced Tea,1,120.00,Cash,120.00
+CF-1173,2026-10-27,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1174,2026-10-28,Whitefield,Bakery,Choco Muffin,3,95.00,UPI,285.00
+CF-1175,2026-10-28,Koramangala,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1176,2026-10-28,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1177,2026-10-28,Whitefield,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1178,2026-10-28,Koramangala,Beverage,Cappuccino,3,140.00,UPI,510.00
+CF-1179,2026-10-28,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1180,2026-10-28,Koramangala,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1181,2026-10-29,Whitefield,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1182,2026-10-29,Indiranagar,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1183,2026-10-29,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1184,2026-10-29,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1185,2026-10-30,Koramangala,Bakery,Butter Croissant,3,110.00,UPI,297.00
+CF-1186,2026-10-30,Whitefield,Bakery,Veg Puff,1,45.00,Cash,45.00
+CF-1187,2026-10-30,Whitefield,Beverage,Filter Coffee,1,60.00,Card,60.00
+CF-1188,2026-10-30,Whitefield,Bakery,Brownie,3,130.00,UPI,390.00
+CF-1189,2026-10-30,Whitefield,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1190,2026-10-30,Koramangala,Bakery,Veg Puff,1,45.00,Card,45.00
+CF-1191,2026-10-30,Indiranagar,Beverage,Iced Tea,2,120.00,UPI,240.00
+CF-1192,2026-10-31,Koramangala,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1193,2026-10-31,Whitefield,Beverage,Masala Chai,1,50.00,Card,50.00
+CF-1194,2026-10-31,Koramangala,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1195,2026-10-31,Koramangala,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1196,2026-10-31,Koramangala,Beverage,Cappuccino,2,140.00,Cash,340.00
+CF-1197,2026-10-31,Koramangala,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1198,2026-10-31,Koramangala,Bakery,Veg Puff,3,45.00,Card,135.00
+CF-1199,2026-10-31,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1200,2026-11-01,Koramangala,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1201,2026-11-01,Koramangala,Beverage,Cold Coffee,3,160.00,UPI,570.00
+CF-1202,2026-11-01,Whitefield,Beverage,Filter Coffee,1,60.00,Card,90.00
+CF-1203,2026-11-01,Koramangala,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1204,2026-11-01,Koramangala,Beverage,Iced Tea,1,120.00,Cash,120.00
+CF-1205,2026-11-01,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1206,2026-11-01,Whitefield,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1207,2026-11-01,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1208,2026-11-01,Whitefield,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1209,2026-11-02,Indiranagar,Beverage,Filter Coffee,1,60.00,Card,90.00
+CF-1210,2026-11-02,Whitefield,Bakery,Brownie,1,130.00,Card,130.00
+CF-1211,2026-11-02,Koramangala,Bakery,Butter Croissant,3,110.00,UPI,330.00
+CF-1212,2026-11-02,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1213,2026-11-02,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1214,2026-11-02,Indiranagar,Bakery,Veg Puff,1,45.00,Card,45.00
+CF-1215,2026-11-02,Koramangala,Beverage,Cold Coffee,3,160.00,Card,570.00
+CF-1216,2026-11-03,Koramangala,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1217,2026-11-03,Whitefield,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1218,2026-11-03,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1219,2026-11-03,Whitefield,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1220,2026-11-03,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1221,2026-11-03,Indiranagar,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1222,2026-11-03,Whitefield,Bakery,Brownie,1,130.00,Card,130.00
+CF-1223,2026-11-04,Whitefield,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1224,2026-11-04,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1225,2026-11-04,Indiranagar,Beverage,Cold Coffee,1,160.00,Cash,160.00
+CF-1226,2026-11-04,Indiranagar,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1227,2026-11-04,Whitefield,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1228,2026-11-05,Indiranagar,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1229,2026-11-05,Indiranagar,Bakery,Cheese Sandwich,2,150.00,UPI,300.00
+CF-1230,2026-11-05,Koramangala,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1231,2026-11-05,Indiranagar,Bakery,Brownie,1,130.00,Cash,130.00
+CF-1232,2026-11-05,Indiranagar,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1233,2026-11-06,Koramangala,Bakery,Butter Croissant,1,110.00,Card,110.00
+CF-1234,2026-11-06,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1235,2026-11-06,Indiranagar,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1236,2026-11-06,Koramangala,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1237,2026-11-07,Koramangala,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1238,2026-11-07,Koramangala,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1239,2026-11-07,Whitefield,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1240,2026-11-07,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1241,2026-11-07,Koramangala,Bakery,Butter Croissant,1,110.00,Card,110.00
+CF-1242,2026-11-07,Koramangala,Beverage,Masala Chai,1,50.00,Cash,80.00
+CF-1243,2026-11-07,Indiranagar,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1244,2026-11-07,Whitefield,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1245,2026-11-08,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1246,2026-11-08,Whitefield,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1247,2026-11-08,Whitefield,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1248,2026-11-08,Koramangala,Beverage,Masala Chai,1,50.00,Cash,50.00
+CF-1249,2026-11-08,Koramangala,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1250,2026-11-08,Whitefield,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1251,2026-11-08,Indiranagar,Beverage,Hot Chocolate,1,170.00,UPI,200.00
+CF-1252,2026-11-08,Koramangala,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1253,2026-11-08,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1254,2026-11-08,Whitefield,Beverage,Iced Tea,3,120.00,Card,360.00
+CF-1255,2026-11-09,Koramangala,Bakery,Butter Croissant,2,110.00,UPI,220.00
+CF-1256,2026-11-09,Koramangala,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1257,2026-11-09,Koramangala,Beverage,Cappuccino,3,140.00,Card,510.00
+CF-1258,2026-11-09,Whitefield,Bakery,Choco Muffin,1,95.00,Card,95.00
+CF-1259,2026-11-09,Koramangala,Beverage,Filter Coffee,3,60.00,UPI,180.00
+CF-1260,2026-11-09,Whitefield,Beverage,Cappuccino,1,140.00,Card,140.00
+CF-1261,2026-11-10,Whitefield,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1262,2026-11-10,Koramangala,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1263,2026-11-10,Whitefield,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1264,2026-11-10,Whitefield,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1265,2026-11-10,Koramangala,Beverage,Iced Tea,1,120.00,Card,150.00
+CF-1266,2026-11-10,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1267,2026-11-11,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1268,2026-11-11,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1269,2026-11-11,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1270,2026-11-11,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1271,2026-11-11,Indiranagar,Beverage,Hot Chocolate,2,170.00,Cash,400.00
+CF-1272,2026-11-12,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1273,2026-11-12,Koramangala,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1274,2026-11-12,Koramangala,Bakery,Brownie,1,130.00,Card,130.00
+CF-1275,2026-11-12,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1276,2026-11-12,Koramangala,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1277,2026-11-12,Whitefield,Beverage,Cappuccino,3,140.00,Cash,510.00
+CF-1278,2026-11-13,Whitefield,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1279,2026-11-13,Indiranagar,Beverage,Masala Chai,1,50.00,Card,50.00
+CF-1280,2026-11-13,Koramangala,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1281,2026-11-13,Koramangala,Bakery,Cheese Sandwich,1,150.00,Cash,150.00
+CF-1282,2026-11-13,Koramangala,Bakery,Cheese Sandwich,1,150.00,Card,150.00
+CF-1283,2026-11-13,Indiranagar,Beverage,Cold Coffee,1,160.00,Cash,160.00
+CF-1284,2026-11-14,Koramangala,Beverage,Iced Tea,3,120.00,Card,360.00
+CF-1285,2026-11-14,Indiranagar,Beverage,Filter Coffee,1,60.00,Cash,90.00
+CF-1286,2026-11-14,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1287,2026-11-14,Whitefield,Bakery,Cheese Sandwich,1,150.00,Cash,150.00
+CF-1288,2026-11-14,Koramangala,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1289,2026-11-14,Whitefield,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1290,2026-11-14,Koramangala,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1291,2026-11-14,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1292,2026-11-14,Whitefield,Bakery,Choco Muffin,1,95.00,Card,95.00
+CF-1293,2026-11-15,Indiranagar,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1294,2026-11-15,Koramangala,Beverage,Hot Chocolate,3,170.00,UPI,510.00
+CF-1295,2026-11-15,Whitefield,Bakery,Brownie,2,130.00,UPI,234.00
+CF-1296,2026-11-15,Koramangala,Beverage,Cold Coffee,1,160.00,Cash,190.00
+CF-1297,2026-11-15,Koramangala,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1298,2026-11-15,Whitefield,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1299,2026-11-15,Whitefield,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1300,2026-11-15,Koramangala,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1301,2026-11-16,Koramangala,Beverage,Iced Tea,1,120.00,UPI,120.00
+CF-1302,2026-11-16,Koramangala,Bakery,Brownie,1,130.00,Card,130.00
+CF-1303,2026-11-16,Indiranagar,Bakery,Butter Croissant,1,110.00,Card,110.00
+CF-1304,2026-11-16,Koramangala,Beverage,Cold Coffee,1,160.00,Card,190.00
+CF-1305,2026-11-16,Indiranagar,Beverage,Masala Chai,2,50.00,Cash,160.00
+CF-1306,2026-11-17,Koramangala,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1307,2026-11-17,Koramangala,Bakery,Cheese Sandwich,2,150.00,UPI,300.00
+CF-1308,2026-11-17,Whitefield,Beverage,Hot Chocolate,1,170.00,UPI,200.00
+CF-1309,2026-11-17,Koramangala,Bakery,Choco Muffin,1,95.00,Card,95.00
+CF-1310,2026-11-17,Indiranagar,Bakery,Cheese Sandwich,3,150.00,Cash,405.00
+CF-1311,2026-11-17,Koramangala,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1312,2026-11-17,Indiranagar,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1313,2026-11-18,Indiranagar,Bakery,Choco Muffin,3,95.00,UPI,256.50
+CF-1314,2026-11-18,Indiranagar,Beverage,Filter Coffee,1,60.00,Cash,60.00
+CF-1315,2026-11-18,Koramangala,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1316,2026-11-18,Whitefield,Bakery,Veg Puff,1,45.00,Cash,45.00
+CF-1317,2026-11-18,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1318,2026-11-18,Whitefield,Beverage,Iced Tea,3,120.00,UPI,360.00
+CF-1319,2026-11-18,Indiranagar,Beverage,Iced Tea,2,120.00,Cash,300.00
+CF-1320,2026-11-19,Whitefield,Bakery,Choco Muffin,3,95.00,UPI,256.50
+CF-1321,2026-11-19,Indiranagar,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1322,2026-11-19,Indiranagar,Bakery,Brownie,1,130.00,Card,130.00
+CF-1323,2026-11-19,Koramangala,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1324,2026-11-19,Koramangala,Beverage,Masala Chai,1,50.00,Cash,50.00
+CF-1325,2026-11-19,Koramangala,Beverage,Cold Coffee,2,160.00,UPI,380.00
+CF-1326,2026-11-19,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1327,2026-11-20,Indiranagar,Bakery,Veg Puff,1,45.00,Card,45.00
+CF-1328,2026-11-20,Koramangala,Beverage,Filter Coffee,1,60.00,Cash,60.00
+CF-1329,2026-11-20,Whitefield,Beverage,Iced Tea,2,120.00,UPI,300.00
+CF-1330,2026-11-20,Koramangala,Bakery,Brownie,3,130.00,UPI,390.00
+CF-1331,2026-11-20,Indiranagar,Beverage,Cold Coffee,2,160.00,UPI,320.00
+CF-1332,2026-11-21,Whitefield,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1333,2026-11-21,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1334,2026-11-21,Whitefield,Beverage,Cappuccino,1,140.00,Cash,170.00
+CF-1335,2026-11-21,Koramangala,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1336,2026-11-21,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1337,2026-11-21,Whitefield,Beverage,Cappuccino,1,140.00,Cash,170.00
+CF-1338,2026-11-21,Koramangala,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1339,2026-11-21,Koramangala,Beverage,Cold Coffee,2,160.00,UPI,380.00
+CF-1340,2026-11-21,Whitefield,Beverage,Masala Chai,1,50.00,Card,80.00
+CF-1341,2026-11-22,Indiranagar,Bakery,Cheese Sandwich,1,150.00,Card,150.00
+CF-1342,2026-11-22,Indiranagar,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1343,2026-11-22,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1344,2026-11-22,Indiranagar,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1345,2026-11-22,Indiranagar,Beverage,Cappuccino,1,140.00,Cash,140.00
+CF-1346,2026-11-22,Koramangala,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1347,2026-11-22,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1348,2026-11-22,Koramangala,Beverage,Cappuccino,1,140.00,Card,140.00
+CF-1349,2026-11-22,Whitefield,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1350,2026-11-22,Indiranagar,Bakery,Cheese Sandwich,1,150.00,Card,150.00
+CF-1351,2026-11-23,Whitefield,Beverage,Cappuccino,3,140.00,Card,510.00
+CF-1352,2026-11-23,Indiranagar,Bakery,Brownie,1,130.00,Card,130.00
+CF-1353,2026-11-23,Koramangala,Beverage,Iced Tea,1,120.00,Card,150.00
+CF-1354,2026-11-23,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1355,2026-11-23,Whitefield,Beverage,Iced Tea,3,120.00,UPI,450.00
+CF-1356,2026-11-24,Koramangala,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1357,2026-11-24,Indiranagar,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1358,2026-11-24,Indiranagar,Beverage,Masala Chai,2,50.00,Cash,160.00
+CF-1359,2026-11-24,Whitefield,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1360,2026-11-25,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1361,2026-11-25,Indiranagar,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1362,2026-11-25,Indiranagar,Beverage,Masala Chai,1,50.00,Card,80.00
+CF-1363,2026-11-25,Indiranagar,Bakery,Brownie,1,130.00,Cash,130.00
+CF-1364,2026-11-25,Whitefield,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1365,2026-11-26,Whitefield,Beverage,Cold Coffee,1,160.00,Card,190.00
+CF-1366,2026-11-26,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1367,2026-11-26,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1368,2026-11-26,Koramangala,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1369,2026-11-26,Indiranagar,Bakery,Veg Puff,1,45.00,Card,45.00
+CF-1370,2026-11-27,Koramangala,Beverage,Iced Tea,1,120.00,Card,120.00
+CF-1371,2026-11-27,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1372,2026-11-27,Koramangala,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1373,2026-11-27,Whitefield,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1374,2026-11-27,Indiranagar,Bakery,Brownie,1,130.00,Card,130.00
+CF-1375,2026-11-28,Whitefield,Beverage,Filter Coffee,1,60.00,Cash,90.00
+CF-1376,2026-11-28,Koramangala,Beverage,Masala Chai,1,50.00,Cash,50.00
+CF-1377,2026-11-28,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1378,2026-11-28,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1379,2026-11-28,Indiranagar,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1380,2026-11-28,Whitefield,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1381,2026-11-28,Koramangala,Bakery,Cheese Sandwich,2,150.00,Cash,300.00
+CF-1382,2026-11-28,Whitefield,Bakery,Choco Muffin,3,95.00,Cash,285.00
+CF-1383,2026-11-28,Whitefield,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1384,2026-11-29,Whitefield,Beverage,Masala Chai,1,50.00,Card,80.00
+CF-1385,2026-11-29,Whitefield,Beverage,Masala Chai,3,50.00,UPI,150.00
+CF-1386,2026-11-29,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1387,2026-11-29,Koramangala,Beverage,Filter Coffee,1,60.00,UPI,90.00
+CF-1388,2026-11-29,Indiranagar,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1389,2026-11-29,Koramangala,Beverage,Iced Tea,2,120.00,UPI,300.00
+CF-1390,2026-11-29,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1391,2026-11-29,Whitefield,Beverage,Hot Chocolate,2,170.00,UPI,400.00
+CF-1392,2026-11-30,Koramangala,Beverage,Filter Coffee,1,60.00,Cash,90.00
+CF-1393,2026-11-30,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1394,2026-11-30,Indiranagar,Bakery,Butter Croissant,1,110.00,Card,110.00
+CF-1395,2026-11-30,Koramangala,Beverage,Hot Chocolate,1,170.00,UPI,200.00
+CF-1396,2026-11-30,Whitefield,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1397,2026-12-01,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1398,2026-12-01,Koramangala,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1399,2026-12-01,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1400,2026-12-01,Koramangala,Beverage,Cold Coffee,1,160.00,Card,160.00
+CF-1401,2026-12-01,Indiranagar,Beverage,Cold Coffee,1,160.00,Cash,190.00
+CF-1402,2026-12-01,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1403,2026-12-01,Whitefield,Bakery,Veg Puff,3,45.00,UPI,135.00
+CF-1404,2026-12-02,Indiranagar,Beverage,Filter Coffee,1,60.00,Cash,60.00
+CF-1405,2026-12-02,Koramangala,Bakery,Veg Puff,1,45.00,Cash,45.00
+CF-1406,2026-12-02,Whitefield,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1407,2026-12-02,Koramangala,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1408,2026-12-02,Indiranagar,Beverage,Hot Chocolate,1,170.00,Cash,200.00
+CF-1409,2026-12-02,Whitefield,Bakery,Cheese Sandwich,2,150.00,UPI,300.00
+CF-1410,2026-12-03,Koramangala,Beverage,Masala Chai,1,50.00,Cash,50.00
+CF-1411,2026-12-03,Whitefield,Beverage,Filter Coffee,1,60.00,Card,60.00
+CF-1412,2026-12-03,Whitefield,Beverage,Cold Coffee,1,160.00,UPI,160.00
+CF-1413,2026-12-03,Whitefield,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1414,2026-12-03,Whitefield,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
+CF-1415,2026-12-03,Whitefield,Beverage,Cold Coffee,1,160.00,Cash,190.00
+CF-1416,2026-12-04,Koramangala,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1417,2026-12-04,Indiranagar,Bakery,Choco Muffin,1,95.00,Card,95.00
+CF-1418,2026-12-04,Indiranagar,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1419,2026-12-04,Koramangala,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1420,2026-12-04,Whitefield,Beverage,Masala Chai,3,50.00,UPI,240.00
+CF-1421,2026-12-05,Indiranagar,Beverage,Hot Chocolate,1,170.00,Cash,170.00
+CF-1422,2026-12-05,Indiranagar,Bakery,Brownie,1,130.00,Cash,130.00
+CF-1423,2026-12-05,Whitefield,Bakery,Choco Muffin,1,95.00,Card,95.00
+CF-1424,2026-12-05,Indiranagar,Bakery,Brownie,2,130.00,Cash,260.00
+CF-1425,2026-12-05,Koramangala,Beverage,Filter Coffee,1,60.00,UPI,60.00
+CF-1426,2026-12-05,Whitefield,Beverage,Cappuccino,1,140.00,UPI,170.00
+CF-1427,2026-12-05,Indiranagar,Bakery,Butter Croissant,3,110.00,UPI,330.00
+CF-1428,2026-12-06,Indiranagar,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1429,2026-12-06,Koramangala,Beverage,Filter Coffee,1,60.00,Card,90.00
+CF-1430,2026-12-06,Whitefield,Beverage,Hot Chocolate,3,170.00,Card,600.00
+CF-1431,2026-12-06,Koramangala,Beverage,Cold Coffee,1,160.00,UPI,190.00
+CF-1432,2026-12-06,Koramangala,Beverage,Cold Coffee,3,160.00,UPI,480.00
+CF-1433,2026-12-06,Indiranagar,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1434,2026-12-06,Koramangala,Beverage,Filter Coffee,2,60.00,Card,180.00
+CF-1435,2026-12-06,Indiranagar,Beverage,Masala Chai,1,50.00,Cash,50.00
+CF-1436,2026-12-06,Indiranagar,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1437,2026-12-06,Whitefield,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1438,2026-12-07,Whitefield,Bakery,Veg Puff,1,45.00,Cash,45.00
+CF-1439,2026-12-07,Whitefield,Beverage,Cold Coffee,2,160.00,UPI,320.00
+CF-1440,2026-12-07,Whitefield,Bakery,Veg Puff,3,45.00,UPI,135.00
+CF-1441,2026-12-07,Whitefield,Beverage,Hot Chocolate,1,170.00,Cash,170.00
+CF-1442,2026-12-07,Koramangala,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1443,2026-12-07,Whitefield,Beverage,Hot Chocolate,1,170.00,UPI,170.00
+CF-1444,2026-12-07,Koramangala,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1445,2026-12-08,Koramangala,Bakery,Choco Muffin,3,95.00,UPI,285.00
+CF-1446,2026-12-08,Indiranagar,Bakery,Brownie,1,130.00,UPI,130.00
+CF-1447,2026-12-08,Koramangala,Bakery,Veg Puff,1,45.00,Card,45.00
+CF-1448,2026-12-08,Koramangala,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1449,2026-12-09,Whitefield,Beverage,Cappuccino,2,140.00,Cash,340.00
+CF-1450,2026-12-09,Whitefield,Bakery,Veg Puff,1,45.00,UPI,45.00
+CF-1451,2026-12-09,Koramangala,Beverage,Hot Chocolate,1,170.00,Card,170.00
+CF-1452,2026-12-09,Indiranagar,Beverage,Cappuccino,1,140.00,UPI,140.00
+CF-1453,2026-12-09,Whitefield,Bakery,Butter Croissant,1,110.00,UPI,110.00
+CF-1454,2026-12-09,Indiranagar,Beverage,Masala Chai,1,50.00,UPI,50.00
+CF-1455,2026-12-10,Whitefield,Beverage,Masala Chai,1,50.00,UPI,80.00
+CF-1456,2026-12-10,Whitefield,Bakery,Brownie,1,130.00,Cash,130.00
+CF-1457,2026-12-10,Indiranagar,Beverage,Iced Tea,1,120.00,UPI,150.00
+CF-1458,2026-12-10,Koramangala,Beverage,Iced Tea,1,120.00,Card,120.00
+CF-1459,2026-12-10,Whitefield,Bakery,Choco Muffin,1,95.00,UPI,95.00
+CF-1460,2026-12-10,Indiranagar,Bakery,Cheese Sandwich,1,150.00,UPI,150.00
